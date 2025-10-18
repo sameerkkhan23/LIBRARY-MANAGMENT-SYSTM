@@ -1,0 +1,31 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Student.master.cs" Inherits="LIBRARY_MNGMT_SYSTM.Student" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+      <div>
+        <div>
+            <h1 style="text-align:center;margin-top:30px;font-weight:900;font-family:Arial">LIBRARY MANAGMENT SYSTEM</h1>
+        </div>   
+        <div style="border:1px solid black;height:50px;display:flex;align-items:center;background-color:black;">
+            <a href="Profile.aspx" style="margin-left:80px;font-weight:900;font-family:Arial;font-size:22px;text-decoration:none;color:white;">PROFILE</a>
+            <a href="search01.aspx" style="margin-left:60px;font-weight:900;font-family:Arial;font-size:22px;text-decoration:none;color:white;">SEARCH</a>
+            <a href="all_bk.aspx" style="margin-left:60px;font-weight:900;font-family:Arial;font-size:22px;text-decoration:none;color:white; ">ALL BOOKS</a>
+            <a href="my_issued.aspx" style="margin-left:60px;font-weight:900;font-family:Arial;font-size:22px;text-decoration:none;color:white;"> MY ISSUED</a>
+            <a href="request.aspx" style="margin-left:60px;font-weight:900;font-family:Arial;font-size:22px;text-decoration:none;color:white;">REQUEST</a>
+            <a href="status.aspx" style="margin-left:60px;font-weight:900;font-family:Arial;font-size:22px;text-decoration:none;color:white;"> STATUS</a>
+            <a href="Logout0.aspx" style="margin-left:60px;font-weight:900;font-family:Arial;font-size:22px;text-decoration:none;color:white;">LOGOUT</a>
+        </div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>

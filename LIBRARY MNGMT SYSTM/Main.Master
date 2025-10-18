@@ -1,0 +1,63 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Main.master.cs" Inherits="LIBRARY_MNGMT_SYSTM.Main" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+        
+    </asp:ContentPlaceHolder>
+    <style>
+        h3{
+           color:white;
+           height:40px;
+           width:250px;
+           font-size:25px;
+           text-align:center;
+           align-content:center;
+           background-color:black;
+           position:relative;
+           left:550px;
+           bottom:20px;
+        }
+        h1 {
+            height: 50px;
+            width: 600px;
+            text-align: center;
+            color: white;
+            background-color: black;
+            align-content: center;
+            align-content: center;
+            position: relative;
+            left:370px;
+            font-weight: 900;
+        }
+   </style> 
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <h1>LIBRARY MANAGEMENT SYSTEM</h1>
+            <h3>ADMIN PANEL</h3>
+            <div style="border:1px solid black;height:50px;display:flex;justify-content:space-around;align-items:center;background-color:black;
+              position:relative;bottom:25px; ">
+            
+            <a href="Home.aspx" style="margin-left:10px;font-weight:900;font-family:Arial;font-size:20px;text-decoration:none;color:white;">HOME</a>
+            <a href="new stud.aspx" style="font-weight:900;font-family:Arial;height:50px;width:100px;text-decoration:none;color:white;">NEW STUDENT</a>
+            <a href="all stu.aspx" style="font-weight:900;font-family:Arial;height:50px;width:100px;text-decoration:none;color:white;">ALL STUDENT</a>
+            <a href="search stu.aspx" style="font-weight:900;font-family:Arial;height:50px;width:100px;text-decoration:none;color:white;"> SEARCH STUDENT</a>
+            <a href="new bk.aspx" style="font-weight:900;font-family:Arial;height:50px;width:80px;text-decoration:none;color:white;">NEW BOOK</a>
+            <a href="all bk.aspx" style="font-weight:900;font-family:Arial; height:50px;width:100px;text-decoration:none;color:white;"> ALL BOOKS</a>
+            <a href="search bk.aspx" style="font-weight:900;font-family:Arial;height:50px;width:100px;text-decoration:none;color:white;">SEARCH BOOK</a>
+            <a href="issue.aspx" style="font-weight:900;font-family:Arial;height:50px;width:100px;text-decoration:none;color:white;">ISSUE BOOK</a>
+            <a href="submit.aspx" style="font-weight:900;font-family:Arial;height:50px;width:100px;text-decoration:none;color:white;">SUBMIT BOOK</a>
+            <a href="all_req.aspx" style="font-weight:900;font-family:Arial;height:50px;width:100px;text-decoration:none;color:white;">ALL REQUEST</a>
+            <a href="Logout.aspx" style="margin-right:10px;font-weight:900;font-family:Arial;text-decoration:none;color:white;font-size:20px">LOGOUT</a>
+          </div>  
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
